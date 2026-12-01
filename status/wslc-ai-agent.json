@@ -1,6 +1,6 @@
 {
   "project": "wslc-ai-agent",
-  "checked": "2026-12-01T00:07:14Z",
+  "checked": "2026-12-01T23:58:38Z",
   "refs": [
     {
       "ref": "develop",
@@ -80,7 +80,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Playwright",
           "version": "1.62.0",
-          "latest": "1.65.1"
+          "latest": "1.65.2"
         },
         {
           "ecosystem": "NuGet",
@@ -234,7 +234,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Playwright",
           "version": "1.62.0",
-          "latest": "1.65.1"
+          "latest": "1.65.2"
         },
         {
           "ecosystem": "NuGet",
@@ -388,7 +388,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Playwright",
           "version": "1.62.0",
-          "latest": "1.65.1"
+          "latest": "1.65.2"
         },
         {
           "ecosystem": "NuGet",
@@ -542,7 +542,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Playwright",
           "version": "1.62.0",
-          "latest": "1.65.1"
+          "latest": "1.65.2"
         },
         {
           "ecosystem": "NuGet",
@@ -696,7 +696,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Playwright",
           "version": "1.62.0",
-          "latest": "1.65.1"
+          "latest": "1.65.2"
         },
         {
           "ecosystem": "NuGet",

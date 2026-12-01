@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01T00:07:14Z",
+  "checked": "2026-12-01T23:58:38Z",
   "libraries": [
     {
       "ecosystem": "dotnet-sdk",
@@ -1302,7 +1302,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Playwright",
       "version": "1.62.0",
-      "latest": "1.65.1",
+      "latest": "1.65.2",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1358,7 +1358,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Windows.SDK.BuildTools",
       "version": "10.0.26100.8249",
-      "latest": "10.0.28000.2957",
+      "latest": "10.0.28000.3231",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1372,7 +1372,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Windows.SDK.BuildTools.MSIX",
       "version": "1.7.20250829.1",
-      "latest": "1.7.261119100",
+      "latest": "1.7.261201100",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
