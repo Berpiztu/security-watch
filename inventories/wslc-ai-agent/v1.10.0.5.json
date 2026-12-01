@@ -1,9 +1,9 @@
 {
   "project": "wslc-ai-agent",
-  "ref": "v1.10.0.1",
+  "ref": "v1.10.0.5",
   "type": "release",
-  "commit": "2ae27f1",
-  "sent": "2026-11-29T01:26:18Z",
+  "commit": "c15c613",
+  "sent": "2026-12-01T00:06:42Z",
   "packages": [
     {
       "ecosystem": "NuGet",
