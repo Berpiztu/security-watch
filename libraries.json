@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01T23:58:38Z",
+  "checked": "2026-12-03T03:11:12Z",
   "libraries": [
     {
       "ecosystem": "dotnet-sdk",
@@ -28,9 +28,9 @@
       "vulnerabilities": [],
       "usedBy": [
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
         "keyplus@v1.0.78",
+        "keyplus@v1.0.79",
         "wslc-ai-agent@develop",
         "wslc-ai-agent@main",
         "wslc-ai-agent@v1.10.0.3",
@@ -61,9 +61,9 @@
       "usedBy": [
         "keyplus@develop",
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
-        "keyplus@v1.0.78"
+        "keyplus@v1.0.78",
+        "keyplus@v1.0.79"
       ]
     },
     {
@@ -1195,9 +1195,9 @@
       "usedBy": [
         "keyplus@develop",
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
-        "keyplus@v1.0.78"
+        "keyplus@v1.0.78",
+        "keyplus@v1.0.79"
       ]
     },
     {
@@ -1209,9 +1209,9 @@
       "usedBy": [
         "keyplus@develop",
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
-        "keyplus@v1.0.78"
+        "keyplus@v1.0.78",
+        "keyplus@v1.0.79"
       ]
     },
     {
@@ -1223,9 +1223,9 @@
       "usedBy": [
         "keyplus@develop",
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
-        "keyplus@v1.0.78"
+        "keyplus@v1.0.78",
+        "keyplus@v1.0.79"
       ]
     },
     {
@@ -1246,9 +1246,9 @@
       "vulnerabilities": [],
       "usedBy": [
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
         "keyplus@v1.0.78",
+        "keyplus@v1.0.79",
         "wslc-ai-agent@develop",
         "wslc-ai-agent@main",
         "wslc-ai-agent@v1.10.0.3",
@@ -1587,9 +1587,9 @@
       "usedBy": [
         "keyplus@develop",
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
-        "keyplus@v1.0.78"
+        "keyplus@v1.0.78",
+        "keyplus@v1.0.79"
       ]
     },
     {
@@ -1601,9 +1601,9 @@
       "usedBy": [
         "keyplus@develop",
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
-        "keyplus@v1.0.78"
+        "keyplus@v1.0.78",
+        "keyplus@v1.0.79"
       ]
     },
     {
@@ -1629,9 +1629,9 @@
       "usedBy": [
         "keyplus@develop",
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
-        "keyplus@v1.0.78"
+        "keyplus@v1.0.78",
+        "keyplus@v1.0.79"
       ]
     },
     {
@@ -1643,9 +1643,9 @@
       "usedBy": [
         "keyplus@develop",
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
-        "keyplus@v1.0.78"
+        "keyplus@v1.0.78",
+        "keyplus@v1.0.79"
       ]
     },
     {
@@ -1713,9 +1713,9 @@
       "usedBy": [
         "keyplus@develop",
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
         "keyplus@v1.0.78",
+        "keyplus@v1.0.79",
         "wslc-ai-agent@develop",
         "wslc-ai-agent@main",
         "wslc-ai-agent@v1.10.0.3",
@@ -1732,9 +1732,9 @@
       "usedBy": [
         "keyplus@develop",
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
-        "keyplus@v1.0.78"
+        "keyplus@v1.0.78",
+        "keyplus@v1.0.79"
       ]
     },
     {
@@ -1746,9 +1746,9 @@
       "usedBy": [
         "keyplus@develop",
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
-        "keyplus@v1.0.78"
+        "keyplus@v1.0.78",
+        "keyplus@v1.0.79"
       ]
     },
     {
@@ -1760,9 +1760,9 @@
       "usedBy": [
         "keyplus@develop",
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
-        "keyplus@v1.0.78"
+        "keyplus@v1.0.78",
+        "keyplus@v1.0.79"
       ]
     },
     {
@@ -1774,9 +1774,9 @@
       "usedBy": [
         "keyplus@develop",
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
-        "keyplus@v1.0.78"
+        "keyplus@v1.0.78",
+        "keyplus@v1.0.79"
       ]
     },
     {
@@ -1788,9 +1788,9 @@
       "usedBy": [
         "keyplus@develop",
         "keyplus@main",
-        "keyplus@v1.0.76",
         "keyplus@v1.0.77",
-        "keyplus@v1.0.78"
+        "keyplus@v1.0.78",
+        "keyplus@v1.0.79"
       ]
     },
     {
