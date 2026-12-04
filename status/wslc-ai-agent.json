@@ -1,6 +1,6 @@
 {
   "project": "wslc-ai-agent",
-  "checked": "2026-12-03T05:13:16Z",
+  "checked": "2026-12-04T06:03:42Z",
   "refs": [
     {
       "ref": "develop",
@@ -86,13 +86,13 @@
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol",
           "version": "2.2.0",
-          "latest": "2.4.0"
+          "latest": "2.4.1"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol.AspNetCore",
           "version": "2.2.0",
-          "latest": "2.4.0"
+          "latest": "2.4.1"
         },
         {
           "ecosystem": "NuGet",
@@ -240,13 +240,13 @@
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol",
           "version": "2.2.0",
-          "latest": "2.4.0"
+          "latest": "2.4.1"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol.AspNetCore",
           "version": "2.2.0",
-          "latest": "2.4.0"
+          "latest": "2.4.1"
         },
         {
           "ecosystem": "NuGet",
@@ -394,13 +394,13 @@
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol",
           "version": "2.2.0",
-          "latest": "2.4.0"
+          "latest": "2.4.1"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol.AspNetCore",
           "version": "2.2.0",
-          "latest": "2.4.0"
+          "latest": "2.4.1"
         },
         {
           "ecosystem": "NuGet",
@@ -548,13 +548,13 @@
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol",
           "version": "2.2.0",
-          "latest": "2.4.0"
+          "latest": "2.4.1"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol.AspNetCore",
           "version": "2.2.0",
-          "latest": "2.4.0"
+          "latest": "2.4.1"
         },
         {
           "ecosystem": "NuGet",
@@ -702,13 +702,13 @@
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol",
           "version": "2.2.0",
-          "latest": "2.4.0"
+          "latest": "2.4.1"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol.AspNetCore",
           "version": "2.2.0",
-          "latest": "2.4.0"
+          "latest": "2.4.1"
         },
         {
           "ecosystem": "NuGet",
