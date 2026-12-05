@@ -1,6 +1,6 @@
 {
   "project": "wslc-ai-agent",
-  "checked": "2026-12-04T06:03:42Z",
+  "checked": "2026-12-05T14:28:47Z",
   "refs": [
     {
       "ref": "develop",
@@ -134,7 +134,7 @@
           "ecosystem": "NuGet",
           "package": "xunit.runner.visualstudio",
           "version": "3.1.4",
-          "latest": "4.0.1"
+          "latest": "4.0.2"
         },
         {
           "ecosystem": "NuGet",
@@ -288,7 +288,7 @@
           "ecosystem": "NuGet",
           "package": "xunit.runner.visualstudio",
           "version": "3.1.4",
-          "latest": "4.0.1"
+          "latest": "4.0.2"
         },
         {
           "ecosystem": "NuGet",
@@ -442,7 +442,7 @@
           "ecosystem": "NuGet",
           "package": "xunit.runner.visualstudio",
           "version": "3.1.4",
-          "latest": "4.0.1"
+          "latest": "4.0.2"
         },
         {
           "ecosystem": "NuGet",
@@ -596,7 +596,7 @@
           "ecosystem": "NuGet",
           "package": "xunit.runner.visualstudio",
           "version": "3.1.4",
-          "latest": "4.0.1"
+          "latest": "4.0.2"
         },
         {
           "ecosystem": "NuGet",
@@ -750,7 +750,7 @@
           "ecosystem": "NuGet",
           "package": "xunit.runner.visualstudio",
           "version": "3.1.4",
-          "latest": "4.0.1"
+          "latest": "4.0.2"
         },
         {
           "ecosystem": "NuGet",

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T06:03:42Z",
+  "checked": "2026-12-05T14:28:47Z",
   "libraries": [
     {
       "ecosystem": "dotnet-sdk",
@@ -3869,7 +3869,7 @@
       "ecosystem": "NuGet",
       "name": "xunit.analyzers",
       "version": "1.18.0",
-      "latest": "2.3.0",
+      "latest": "2.4.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -3939,7 +3939,7 @@
       "ecosystem": "NuGet",
       "name": "xunit.runner.visualstudio",
       "version": "3.1.4",
-      "latest": "4.0.1",
+      "latest": "4.0.2",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
