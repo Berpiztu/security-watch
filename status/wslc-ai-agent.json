@@ -1,6 +1,6 @@
 {
   "project": "wslc-ai-agent",
-  "checked": "2026-12-05T14:28:47Z",
+  "checked": "2026-12-06T14:30:20Z",
   "refs": [
     {
       "ref": "develop",
@@ -140,7 +140,7 @@
           "ecosystem": "NuGet",
           "package": "YamlDotNet",
           "version": "16.2.1",
-          "latest": "18.1.0"
+          "latest": "18.1.1"
         },
         {
           "ecosystem": "PyPI",
@@ -294,7 +294,7 @@
           "ecosystem": "NuGet",
           "package": "YamlDotNet",
           "version": "16.2.1",
-          "latest": "18.1.0"
+          "latest": "18.1.1"
         },
         {
           "ecosystem": "PyPI",
@@ -448,7 +448,7 @@
           "ecosystem": "NuGet",
           "package": "YamlDotNet",
           "version": "16.2.1",
-          "latest": "18.1.0"
+          "latest": "18.1.1"
         },
         {
           "ecosystem": "PyPI",
@@ -602,7 +602,7 @@
           "ecosystem": "NuGet",
           "package": "YamlDotNet",
           "version": "16.2.1",
-          "latest": "18.1.0"
+          "latest": "18.1.1"
         },
         {
           "ecosystem": "PyPI",
@@ -756,7 +756,7 @@
           "ecosystem": "NuGet",
           "package": "YamlDotNet",
           "version": "16.2.1",
-          "latest": "18.1.0"
+          "latest": "18.1.1"
         },
         {
           "ecosystem": "PyPI",
