@@ -1,9 +1,9 @@
 {
   "project": "keyplus",
-  "ref": "v1.0.77",
+  "ref": "v1.0.80",
   "type": "release",
-  "commit": "1cde3c1",
-  "sent": "2026-11-14T09:14:05Z",
+  "commit": "571142d",
+  "sent": "2026-12-06T22:01:12Z",
   "packages": [
     {
       "ecosystem": "NuGet",
