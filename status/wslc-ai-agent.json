@@ -1,12 +1,12 @@
 {
   "project": "wslc-ai-agent",
-  "checked": "2026-12-08T09:04:40Z",
+  "checked": "2026-12-08T10:01:43Z",
   "refs": [
     {
-      "ref": "main",
+      "ref": "develop",
       "type": "branch",
-      "commit": "ea4a8fe",
-      "sent": "2026-12-08T09:01:01Z",
+      "commit": "ec5bac8",
+      "sent": "2026-12-08T10:00:55Z",
       "blocking": false,
       "findings": [],
       "updates": [
@@ -157,10 +157,10 @@
       ]
     },
     {
-      "ref": "develop",
+      "ref": "main",
       "type": "branch",
-      "commit": "a74913c",
-      "sent": "2026-12-08T08:55:26Z",
+      "commit": "ea4a8fe",
+      "sent": "2026-12-08T09:01:01Z",
       "blocking": false,
       "findings": [],
       "updates": [
