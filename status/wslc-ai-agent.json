@@ -1,12 +1,12 @@
 {
   "project": "wslc-ai-agent",
-  "checked": "2026-12-07T17:11:55Z",
+  "checked": "2026-12-08T08:52:51Z",
   "refs": [
     {
       "ref": "develop",
       "type": "branch",
-      "commit": "ea7e0dc",
-      "sent": "2026-11-25T08:38:09Z",
+      "commit": "a74913c",
+      "sent": "2026-12-08T08:52:13Z",
       "blocking": false,
       "findings": [],
       "updates": [
@@ -44,7 +44,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.AspNetCore.Components.WebView.Maui",
           "version": "10.0.110",
-          "latest": "11.0.10"
+          "latest": "11.0.20"
         },
         {
           "ecosystem": "NuGet",
@@ -68,7 +68,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Maui.Controls",
           "version": "10.0.110",
-          "latest": "11.0.10"
+          "latest": "11.0.20"
         },
         {
           "ecosystem": "NuGet",
@@ -198,7 +198,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.AspNetCore.Components.WebView.Maui",
           "version": "10.0.110",
-          "latest": "11.0.10"
+          "latest": "11.0.20"
         },
         {
           "ecosystem": "NuGet",
@@ -222,7 +222,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Maui.Controls",
           "version": "10.0.110",
-          "latest": "11.0.10"
+          "latest": "11.0.20"
         },
         {
           "ecosystem": "NuGet",
@@ -352,7 +352,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.AspNetCore.Components.WebView.Maui",
           "version": "10.0.110",
-          "latest": "11.0.10"
+          "latest": "11.0.20"
         },
         {
           "ecosystem": "NuGet",
@@ -376,7 +376,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Maui.Controls",
           "version": "10.0.110",
-          "latest": "11.0.10"
+          "latest": "11.0.20"
         },
         {
           "ecosystem": "NuGet",
@@ -506,7 +506,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.AspNetCore.Components.WebView.Maui",
           "version": "10.0.110",
-          "latest": "11.0.10"
+          "latest": "11.0.20"
         },
         {
           "ecosystem": "NuGet",
@@ -530,7 +530,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Maui.Controls",
           "version": "10.0.110",
-          "latest": "11.0.10"
+          "latest": "11.0.20"
         },
         {
           "ecosystem": "NuGet",
@@ -660,7 +660,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.AspNetCore.Components.WebView.Maui",
           "version": "10.0.110",
-          "latest": "11.0.10"
+          "latest": "11.0.20"
         },
         {
           "ecosystem": "NuGet",
@@ -684,7 +684,7 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Maui.Controls",
           "version": "10.0.110",
-          "latest": "11.0.10"
+          "latest": "11.0.20"
         },
         {
           "ecosystem": "NuGet",

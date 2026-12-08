@@ -2,8 +2,8 @@
   "project": "wslc-ai-agent",
   "ref": "develop",
   "type": "branch",
-  "commit": "ea7e0dc",
-  "sent": "2026-11-25T08:38:09Z",
+  "commit": "a74913c",
+  "sent": "2026-12-08T08:52:13Z",
   "packages": [
     {
       "ecosystem": "NuGet",
@@ -500,7 +500,7 @@
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.NET.Sdk.WebAssembly.Pack",
-      "version": "10.0.14",
+      "version": "10.0.12",
       "direct": false
     },
     {
