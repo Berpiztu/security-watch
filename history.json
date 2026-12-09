@@ -48,7 +48,7 @@
       "fixedIn": "SDK 10.0.404",
       "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.15/10.0.15.md",
       "opened": "2026-11-11",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-09",
       "where": [
         "develop"
       ]
@@ -69,6 +69,64 @@
       "closed": "2026-11-25",
       "where": [
         "develop"
+      ]
+    },
+    {
+      "project": "keyplus",
+      "key": "dotnet-sdk|.NET SDK|10.0.404|dotnet-10.0.16",
+      "ecosystem": "dotnet-sdk",
+      "package": ".NET SDK",
+      "version": "10.0.404",
+      "advisory": "dotnet-10.0.16",
+      "cve": "CVE-2026-133284, CVE-2026-133298, CVE-2026-133290, CVE-2026-133291, CVE-2026-136581, CVE-2026-136568, CVE-2026-133295, CVE-2026-136567, CVE-2026-133296, CVE-2026-133301, CVE-2026-133288, CVE-2026-133292, CVE-2026-133299, CVE-2026-133285, CVE-2026-128145, CVE-2026-133297, CVE-2026-133286, CVE-2026-133287, CVE-2026-136570, CVE-2026-133289, CVE-2026-133293, CVE-2026-135352, CVE-2026-139922",
+      "severity": "security-release",
+      "fixedIn": "SDK 10.0.405",
+      "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
+      "opened": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "where": [
+        "main",
+        "v1.0.78",
+        "v1.0.79",
+        "v1.0.80"
+      ]
+    },
+    {
+      "project": "keyplus",
+      "key": "dotnet-sdk|.NET SDK|10.0.403|dotnet-10.0.16",
+      "ecosystem": "dotnet-sdk",
+      "package": ".NET SDK",
+      "version": "10.0.403",
+      "advisory": "dotnet-10.0.16",
+      "cve": "CVE-2026-133284, CVE-2026-133298, CVE-2026-133290, CVE-2026-133291, CVE-2026-136581, CVE-2026-136568, CVE-2026-133295, CVE-2026-136567, CVE-2026-133296, CVE-2026-133301, CVE-2026-133288, CVE-2026-133292, CVE-2026-133299, CVE-2026-133285, CVE-2026-128145, CVE-2026-133297, CVE-2026-133286, CVE-2026-133287, CVE-2026-136570, CVE-2026-133289, CVE-2026-133293, CVE-2026-135352, CVE-2026-139922",
+      "severity": "security-release",
+      "fixedIn": "SDK 10.0.405",
+      "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
+      "opened": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "where": [
+        "develop"
+      ]
+    },
+    {
+      "project": "wslc-ai-agent",
+      "key": "dotnet-sdk|.NET SDK|10.0.404|dotnet-10.0.16",
+      "ecosystem": "dotnet-sdk",
+      "package": ".NET SDK",
+      "version": "10.0.404",
+      "advisory": "dotnet-10.0.16",
+      "cve": "CVE-2026-133284, CVE-2026-133298, CVE-2026-133290, CVE-2026-133291, CVE-2026-136581, CVE-2026-136568, CVE-2026-133295, CVE-2026-136567, CVE-2026-133296, CVE-2026-133301, CVE-2026-133288, CVE-2026-133292, CVE-2026-133299, CVE-2026-133285, CVE-2026-128145, CVE-2026-133297, CVE-2026-133286, CVE-2026-133287, CVE-2026-136570, CVE-2026-133289, CVE-2026-133293, CVE-2026-135352, CVE-2026-139922",
+      "severity": "security-release",
+      "fixedIn": "SDK 10.0.405",
+      "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
+      "opened": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "where": [
+        "develop",
+        "main",
+        "v1.10.0.5",
+        "v1.10.0.6",
+        "v1.10.0.7"
       ]
     }
   ]

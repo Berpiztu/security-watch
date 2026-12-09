@@ -1,14 +1,29 @@
 {
   "project": "keyplus",
-  "checked": "2026-12-08T16:51:15Z",
+  "checked": "2026-12-09T19:04:56Z",
   "refs": [
     {
       "ref": "main",
       "type": "branch",
       "commit": "5faa79a",
       "sent": "2026-11-14T05:53:44Z",
-      "blocking": false,
-      "findings": [],
+      "blocking": true,
+      "worst": "security-release",
+      "findings": [
+        {
+          "ecosystem": "dotnet-sdk",
+          "package": ".NET SDK",
+          "version": "10.0.404",
+          "advisory": "dotnet-10.0.16",
+          "cve": "CVE-2026-133284, CVE-2026-133298, CVE-2026-133290, CVE-2026-133291, CVE-2026-136581, CVE-2026-136568, CVE-2026-133295, CVE-2026-136567, CVE-2026-133296, CVE-2026-133301, CVE-2026-133288, CVE-2026-133292, CVE-2026-133299, CVE-2026-133285, CVE-2026-128145, CVE-2026-133297, CVE-2026-133286, CVE-2026-133287, CVE-2026-136570, CVE-2026-133289, CVE-2026-133293, CVE-2026-135352, CVE-2026-139922",
+          "severity": "security-release",
+          "blocking": true,
+          "summary": "The SDK bundles runtime 10.0.15; .NET 10.0.16, a security release, fixed 23 CVEs after it",
+          "fixedIn": "SDK 10.0.405",
+          "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
+          "since": "2026-12-09"
+        }
+      ],
       "updates": [
         {
           "ecosystem": "NuGet",
@@ -27,6 +42,12 @@
           "package": "NAudio.WinMM",
           "version": "2.2.1",
           "latest": "3.3.0"
+        },
+        {
+          "ecosystem": "dotnet-sdk",
+          "package": ".NET SDK",
+          "version": "10.0.404",
+          "latest": "10.0.405"
         }
       ],
       "images": []
@@ -43,12 +64,25 @@
           "ecosystem": "dotnet-sdk",
           "package": ".NET SDK",
           "version": "10.0.403",
+          "advisory": "dotnet-10.0.16",
+          "cve": "CVE-2026-133284, CVE-2026-133298, CVE-2026-133290, CVE-2026-133291, CVE-2026-136581, CVE-2026-136568, CVE-2026-133295, CVE-2026-136567, CVE-2026-133296, CVE-2026-133301, CVE-2026-133288, CVE-2026-133292, CVE-2026-133299, CVE-2026-133285, CVE-2026-128145, CVE-2026-133297, CVE-2026-133286, CVE-2026-133287, CVE-2026-136570, CVE-2026-133289, CVE-2026-133293, CVE-2026-135352, CVE-2026-139922",
+          "severity": "security-release",
+          "blocking": true,
+          "summary": "The SDK bundles runtime 10.0.14; .NET 10.0.16, a security release, fixed 23 CVEs after it",
+          "fixedIn": "SDK 10.0.405",
+          "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
+          "since": "2026-12-09"
+        },
+        {
+          "ecosystem": "dotnet-sdk",
+          "package": ".NET SDK",
+          "version": "10.0.403",
           "advisory": "dotnet-10.0.15",
           "cve": "CVE-2026-114146, CVE-2026-109475, CVE-2026-114147, CVE-2026-105544, CVE-2026-114149, CVE-2026-114151, CVE-2026-114152, CVE-2026-114154, CVE-2026-109476, CVE-2026-118745, CVE-2026-114155, CVE-2026-70175, CVE-2026-118747, CVE-2026-114157, CVE-2026-114158, CVE-2026-114159",
           "severity": "security-release",
           "blocking": true,
           "summary": "The SDK bundles runtime 10.0.14; .NET 10.0.15, a security release, fixed 16 CVEs after it",
-          "fixedIn": "SDK 10.0.404",
+          "fixedIn": "SDK 10.0.405",
           "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.15/10.0.15.md",
           "since": "2026-11-11"
         }
@@ -76,7 +110,7 @@
           "ecosystem": "dotnet-sdk",
           "package": ".NET SDK",
           "version": "10.0.403",
-          "latest": "10.0.404"
+          "latest": "10.0.405"
         }
       ],
       "images": []
@@ -86,8 +120,23 @@
       "type": "release",
       "commit": "571142d",
       "sent": "2026-12-06T22:01:12Z",
-      "blocking": false,
-      "findings": [],
+      "blocking": true,
+      "worst": "security-release",
+      "findings": [
+        {
+          "ecosystem": "dotnet-sdk",
+          "package": ".NET SDK",
+          "version": "10.0.404",
+          "advisory": "dotnet-10.0.16",
+          "cve": "CVE-2026-133284, CVE-2026-133298, CVE-2026-133290, CVE-2026-133291, CVE-2026-136581, CVE-2026-136568, CVE-2026-133295, CVE-2026-136567, CVE-2026-133296, CVE-2026-133301, CVE-2026-133288, CVE-2026-133292, CVE-2026-133299, CVE-2026-133285, CVE-2026-128145, CVE-2026-133297, CVE-2026-133286, CVE-2026-133287, CVE-2026-136570, CVE-2026-133289, CVE-2026-133293, CVE-2026-135352, CVE-2026-139922",
+          "severity": "security-release",
+          "blocking": true,
+          "summary": "The SDK bundles runtime 10.0.15; .NET 10.0.16, a security release, fixed 23 CVEs after it",
+          "fixedIn": "SDK 10.0.405",
+          "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
+          "since": "2026-12-09"
+        }
+      ],
       "updates": [
         {
           "ecosystem": "NuGet",
@@ -106,6 +155,12 @@
           "package": "NAudio.WinMM",
           "version": "2.2.1",
           "latest": "3.3.0"
+        },
+        {
+          "ecosystem": "dotnet-sdk",
+          "package": ".NET SDK",
+          "version": "10.0.404",
+          "latest": "10.0.405"
         }
       ],
       "images": []
@@ -115,8 +170,23 @@
       "type": "release",
       "commit": "d0c76f9",
       "sent": "2026-12-03T03:10:26Z",
-      "blocking": false,
-      "findings": [],
+      "blocking": true,
+      "worst": "security-release",
+      "findings": [
+        {
+          "ecosystem": "dotnet-sdk",
+          "package": ".NET SDK",
+          "version": "10.0.404",
+          "advisory": "dotnet-10.0.16",
+          "cve": "CVE-2026-133284, CVE-2026-133298, CVE-2026-133290, CVE-2026-133291, CVE-2026-136581, CVE-2026-136568, CVE-2026-133295, CVE-2026-136567, CVE-2026-133296, CVE-2026-133301, CVE-2026-133288, CVE-2026-133292, CVE-2026-133299, CVE-2026-133285, CVE-2026-128145, CVE-2026-133297, CVE-2026-133286, CVE-2026-133287, CVE-2026-136570, CVE-2026-133289, CVE-2026-133293, CVE-2026-135352, CVE-2026-139922",
+          "severity": "security-release",
+          "blocking": true,
+          "summary": "The SDK bundles runtime 10.0.15; .NET 10.0.16, a security release, fixed 23 CVEs after it",
+          "fixedIn": "SDK 10.0.405",
+          "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
+          "since": "2026-12-09"
+        }
+      ],
       "updates": [
         {
           "ecosystem": "NuGet",
@@ -135,6 +205,12 @@
           "package": "NAudio.WinMM",
           "version": "2.2.1",
           "latest": "3.3.0"
+        },
+        {
+          "ecosystem": "dotnet-sdk",
+          "package": ".NET SDK",
+          "version": "10.0.404",
+          "latest": "10.0.405"
         }
       ],
       "images": []
@@ -144,8 +220,23 @@
       "type": "release",
       "commit": "7efcdd4",
       "sent": "2026-11-23T18:00:24Z",
-      "blocking": false,
-      "findings": [],
+      "blocking": true,
+      "worst": "security-release",
+      "findings": [
+        {
+          "ecosystem": "dotnet-sdk",
+          "package": ".NET SDK",
+          "version": "10.0.404",
+          "advisory": "dotnet-10.0.16",
+          "cve": "CVE-2026-133284, CVE-2026-133298, CVE-2026-133290, CVE-2026-133291, CVE-2026-136581, CVE-2026-136568, CVE-2026-133295, CVE-2026-136567, CVE-2026-133296, CVE-2026-133301, CVE-2026-133288, CVE-2026-133292, CVE-2026-133299, CVE-2026-133285, CVE-2026-128145, CVE-2026-133297, CVE-2026-133286, CVE-2026-133287, CVE-2026-136570, CVE-2026-133289, CVE-2026-133293, CVE-2026-135352, CVE-2026-139922",
+          "severity": "security-release",
+          "blocking": true,
+          "summary": "The SDK bundles runtime 10.0.15; .NET 10.0.16, a security release, fixed 23 CVEs after it",
+          "fixedIn": "SDK 10.0.405",
+          "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
+          "since": "2026-12-09"
+        }
+      ],
       "updates": [
         {
           "ecosystem": "NuGet",
@@ -164,6 +255,12 @@
           "package": "NAudio.WinMM",
           "version": "2.2.1",
           "latest": "3.3.0"
+        },
+        {
+          "ecosystem": "dotnet-sdk",
+          "package": ".NET SDK",
+          "version": "10.0.404",
+          "latest": "10.0.405"
         }
       ],
       "images": []

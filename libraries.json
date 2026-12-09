@@ -1,18 +1,26 @@
 {
-  "checked": "2026-12-08T16:51:15Z",
+  "checked": "2026-12-09T19:04:56Z",
   "libraries": [
     {
       "ecosystem": "dotnet-sdk",
       "name": ".NET SDK",
       "version": "10.0.403",
-      "latest": "10.0.404",
+      "latest": "10.0.405",
       "vulnerabilities": [
+        {
+          "advisory": "dotnet-10.0.16",
+          "cve": "CVE-2026-133284, CVE-2026-133298, CVE-2026-133290, CVE-2026-133291, CVE-2026-136581, CVE-2026-136568, CVE-2026-133295, CVE-2026-136567, CVE-2026-133296, CVE-2026-133301, CVE-2026-133288, CVE-2026-133292, CVE-2026-133299, CVE-2026-133285, CVE-2026-128145, CVE-2026-133297, CVE-2026-133286, CVE-2026-133287, CVE-2026-136570, CVE-2026-133289, CVE-2026-133293, CVE-2026-135352, CVE-2026-139922",
+          "severity": "security-release",
+          "summary": "The SDK bundles runtime 10.0.14; .NET 10.0.16, a security release, fixed 23 CVEs after it",
+          "fixedIn": "SDK 10.0.405",
+          "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md"
+        },
         {
           "advisory": "dotnet-10.0.15",
           "cve": "CVE-2026-114146, CVE-2026-109475, CVE-2026-114147, CVE-2026-105544, CVE-2026-114149, CVE-2026-114151, CVE-2026-114152, CVE-2026-114154, CVE-2026-109476, CVE-2026-118745, CVE-2026-114155, CVE-2026-70175, CVE-2026-118747, CVE-2026-114157, CVE-2026-114158, CVE-2026-114159",
           "severity": "security-release",
           "summary": "The SDK bundles runtime 10.0.14; .NET 10.0.15, a security release, fixed 16 CVEs after it",
-          "fixedIn": "SDK 10.0.404",
+          "fixedIn": "SDK 10.0.405",
           "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.15/10.0.15.md"
         }
       ],
@@ -24,8 +32,17 @@
       "ecosystem": "dotnet-sdk",
       "name": ".NET SDK",
       "version": "10.0.404",
-      "latest": "10.0.404",
-      "vulnerabilities": [],
+      "latest": "10.0.405",
+      "vulnerabilities": [
+        {
+          "advisory": "dotnet-10.0.16",
+          "cve": "CVE-2026-133284, CVE-2026-133298, CVE-2026-133290, CVE-2026-133291, CVE-2026-136581, CVE-2026-136568, CVE-2026-133295, CVE-2026-136567, CVE-2026-133296, CVE-2026-133301, CVE-2026-133288, CVE-2026-133292, CVE-2026-133299, CVE-2026-133285, CVE-2026-128145, CVE-2026-133297, CVE-2026-133286, CVE-2026-133287, CVE-2026-136570, CVE-2026-133289, CVE-2026-133293, CVE-2026-135352, CVE-2026-139922",
+          "severity": "security-release",
+          "summary": "The SDK bundles runtime 10.0.15; .NET 10.0.16, a security release, fixed 23 CVEs after it",
+          "fixedIn": "SDK 10.0.405",
+          "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md"
+        }
+      ],
       "usedBy": [
         "keyplus@main",
         "keyplus@v1.0.78",
@@ -56,7 +73,7 @@
       "ecosystem": "NuGet",
       "name": "Google.Protobuf",
       "version": "3.30.2",
-      "latest": "3.36.2",
+      "latest": "3.37.0",
       "vulnerabilities": [],
       "usedBy": [
         "keyplus@develop",
@@ -82,7 +99,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.App.Internal.Assets",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -96,7 +113,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.Authorization",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -110,7 +127,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.Components",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -124,7 +141,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.Components.Analyzers",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -138,7 +155,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.Components.Forms",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -152,7 +169,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.Components.Web",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -166,7 +183,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.Components.WebAssembly",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -180,7 +197,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.Components.WebAssembly.DevServer",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -194,7 +211,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.Components.WebAssembly.Server",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -208,7 +225,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.Components.WebView",
       "version": "10.0.0",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -236,7 +253,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.Metadata",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -250,7 +267,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.Mvc.Testing",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -264,7 +281,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.OpenApi",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -278,7 +295,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.AspNetCore.TestHost",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -292,7 +309,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Bcl.AsyncInterfaces",
       "version": "6.0.0",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -306,7 +323,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.CodeCoverage",
       "version": "17.14.1",
-      "latest": "18.12.0",
+      "latest": "18.13.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -320,7 +337,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.AI.Abstractions",
       "version": "10.8.3",
-      "latest": "11.0.1",
+      "latest": "11.1.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -334,7 +351,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Caching.Abstractions",
       "version": "10.0.10",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -348,7 +365,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Configuration",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -362,7 +379,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Configuration.Abstractions",
       "version": "10.0.10",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -376,7 +393,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Configuration.Abstractions",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -390,7 +407,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Configuration.Binder",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -404,7 +421,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Configuration.CommandLine",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -418,7 +435,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Configuration.EnvironmentVariables",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -432,7 +449,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Configuration.FileExtensions",
       "version": "10.0.0",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -446,7 +463,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Configuration.FileExtensions",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -460,7 +477,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Configuration.Json",
       "version": "10.0.0",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -474,7 +491,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Configuration.Json",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -488,7 +505,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Configuration.UserSecrets",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -502,7 +519,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.DependencyInjection",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -516,7 +533,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
       "version": "10.0.10",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -530,7 +547,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -544,7 +561,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.DependencyModel",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -558,7 +575,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Diagnostics",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -572,7 +589,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Diagnostics.Abstractions",
       "version": "10.0.10",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -586,7 +603,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Diagnostics.Abstractions",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -600,7 +617,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.FileProviders.Abstractions",
       "version": "10.0.0",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -614,7 +631,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.FileProviders.Abstractions",
       "version": "10.0.10",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -628,7 +645,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.FileProviders.Abstractions",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -642,7 +659,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.FileProviders.Composite",
       "version": "10.0.0",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -656,7 +673,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.FileProviders.Embedded",
       "version": "10.0.0",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -670,7 +687,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.FileProviders.Physical",
       "version": "10.0.0",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -684,7 +701,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.FileProviders.Physical",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -698,7 +715,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.FileSystemGlobbing",
       "version": "10.0.0",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -712,7 +729,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.FileSystemGlobbing",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -726,7 +743,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Hosting",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -740,7 +757,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Hosting.Abstractions",
       "version": "10.0.0",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -754,7 +771,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Hosting.Abstractions",
       "version": "10.0.10",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -768,7 +785,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Hosting.Abstractions",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -782,7 +799,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Localization",
       "version": "10.0.1",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -796,7 +813,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Localization.Abstractions",
       "version": "10.0.1",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -810,7 +827,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Logging",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -824,7 +841,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Logging.Abstractions",
       "version": "10.0.10",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -838,7 +855,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Logging.Abstractions",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -852,7 +869,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Logging.Configuration",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -866,7 +883,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Logging.Console",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -880,7 +897,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Logging.Debug",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -894,7 +911,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Logging.EventLog",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -908,7 +925,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Logging.EventSource",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -922,7 +939,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Options",
       "version": "10.0.10",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -936,7 +953,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Options",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -950,7 +967,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Options.ConfigurationExtensions",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -964,7 +981,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Primitives",
       "version": "10.0.10",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -978,7 +995,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Primitives",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -992,7 +1009,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Extensions.Validation",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1034,7 +1051,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.JSInterop",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1048,7 +1065,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.JSInterop.WebAssembly",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1230,7 +1247,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.NET.ILLink.Tasks",
       "version": "10.0.14",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "keyplus@develop"
@@ -1240,7 +1257,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.NET.ILLink.Tasks",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "keyplus@main",
@@ -1258,7 +1275,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.NET.Sdk.WebAssembly.Pack",
       "version": "10.0.12",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1271,7 +1288,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.NET.Sdk.WebAssembly.Pack",
       "version": "10.0.14",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5"
@@ -1281,7 +1298,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.NET.Test.Sdk",
       "version": "17.14.1",
-      "latest": "18.12.1",
+      "latest": "18.13.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1323,7 +1340,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.TestPlatform.ObjectModel",
       "version": "17.14.1",
-      "latest": "18.12.0",
+      "latest": "18.13.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1337,7 +1354,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.TestPlatform.TestHost",
       "version": "17.14.1",
-      "latest": "18.12.1",
+      "latest": "18.13.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1393,7 +1410,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.WindowsAppSDK",
       "version": "1.8.260529003",
-      "latest": "2.7.0",
+      "latest": "2.7.2",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1407,7 +1424,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.WindowsAppSDK.AI",
       "version": "1.8.76",
-      "latest": "2.7.0",
+      "latest": "2.7.2",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1421,7 +1438,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.WindowsAppSDK.Base",
       "version": "1.8.251216001",
-      "latest": "2.7.0",
+      "latest": "2.7.2",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1435,7 +1452,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.WindowsAppSDK.DWrite",
       "version": "1.8.25122902",
-      "latest": "2.7.0",
+      "latest": "2.7.2",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1449,7 +1466,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.WindowsAppSDK.Foundation",
       "version": "1.8.260527000",
-      "latest": "2.7.0",
+      "latest": "2.7.2",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1463,7 +1480,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.WindowsAppSDK.InteractiveExperiences",
       "version": "1.8.260525001",
-      "latest": "2.7.0",
+      "latest": "2.7.2",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1477,7 +1494,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.WindowsAppSDK.ML",
       "version": "1.8.2197",
-      "latest": "2.7.0",
+      "latest": "2.7.2",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1491,7 +1508,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.WindowsAppSDK.Runtime",
       "version": "1.8.260529003",
-      "latest": "2.7.0",
+      "latest": "2.7.2",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1505,7 +1522,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.WindowsAppSDK.Widgets",
       "version": "1.8.251231004",
-      "latest": "2.7.0",
+      "latest": "2.7.2",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1519,7 +1536,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.WindowsAppSDK.WinUI",
       "version": "1.8.260528001",
-      "latest": "2.7.0",
+      "latest": "2.7.2",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1575,7 +1592,7 @@
       "ecosystem": "NuGet",
       "name": "MudBlazor",
       "version": "9.10.0",
-      "latest": "9.14.0",
+      "latest": "9.15.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1697,7 +1714,7 @@
       "ecosystem": "NuGet",
       "name": "System.Diagnostics.EventLog",
       "version": "10.0.15",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -1711,7 +1728,7 @@
       "ecosystem": "NuGet",
       "name": "System.Numerics.Tensors",
       "version": "9.0.0",
-      "latest": "11.0.0",
+      "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "keyplus@develop",
