@@ -1,6 +1,6 @@
 {
   "project": "wslc-ai-agent",
-  "checked": "2026-12-09T19:04:59Z",
+  "checked": "2026-12-10T20:59:15Z",
   "refs": [
     {
       "ref": "develop",
@@ -22,6 +22,19 @@
           "fixedIn": "SDK 10.0.405",
           "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
           "since": "2026-12-09"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Microsoft.Extensions.Validation",
+          "version": "10.0.15",
+          "advisory": "GHSA-rqwp-67g9-2w53",
+          "cve": "CVE-2026-136568",
+          "severity": "high",
+          "blocking": true,
+          "summary": "Microsoft Security Advisory CVE-2026-136568 - ASP.NET Core Denial of Service Vulnerability",
+          "fixedIn": "10.0.16",
+          "url": "https://osv.dev/vulnerability/GHSA-rqwp-67g9-2w53",
+          "since": "2026-12-10"
         }
       ],
       "updates": [
@@ -141,9 +154,27 @@
         },
         {
           "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.LiveData",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.LiveData.Core.Ktx",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.Process",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
           "package": "Xamarin.Firebase.Messaging",
           "version": "125.1.3",
-          "latest": "126.0.1"
+          "latest": "126.0.2"
         },
         {
           "ecosystem": "NuGet",
@@ -197,6 +228,19 @@
           "fixedIn": "SDK 10.0.405",
           "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
           "since": "2026-12-09"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Microsoft.Extensions.Validation",
+          "version": "10.0.15",
+          "advisory": "GHSA-rqwp-67g9-2w53",
+          "cve": "CVE-2026-136568",
+          "severity": "high",
+          "blocking": true,
+          "summary": "Microsoft Security Advisory CVE-2026-136568 - ASP.NET Core Denial of Service Vulnerability",
+          "fixedIn": "10.0.16",
+          "url": "https://osv.dev/vulnerability/GHSA-rqwp-67g9-2w53",
+          "since": "2026-12-10"
         }
       ],
       "updates": [
@@ -316,9 +360,27 @@
         },
         {
           "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.LiveData",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.LiveData.Core.Ktx",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.Process",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
           "package": "Xamarin.Firebase.Messaging",
           "version": "125.1.3",
-          "latest": "126.0.1"
+          "latest": "126.0.2"
         },
         {
           "ecosystem": "NuGet",
@@ -372,6 +434,19 @@
           "fixedIn": "SDK 10.0.405",
           "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
           "since": "2026-12-09"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Microsoft.Extensions.Validation",
+          "version": "10.0.15",
+          "advisory": "GHSA-rqwp-67g9-2w53",
+          "cve": "CVE-2026-136568",
+          "severity": "high",
+          "blocking": true,
+          "summary": "Microsoft Security Advisory CVE-2026-136568 - ASP.NET Core Denial of Service Vulnerability",
+          "fixedIn": "10.0.16",
+          "url": "https://osv.dev/vulnerability/GHSA-rqwp-67g9-2w53",
+          "since": "2026-12-10"
         }
       ],
       "updates": [
@@ -491,9 +566,27 @@
         },
         {
           "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.LiveData",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.LiveData.Core.Ktx",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.Process",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
           "package": "Xamarin.Firebase.Messaging",
           "version": "125.1.3",
-          "latest": "126.0.1"
+          "latest": "126.0.2"
         },
         {
           "ecosystem": "NuGet",
@@ -547,6 +640,19 @@
           "fixedIn": "SDK 10.0.405",
           "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
           "since": "2026-12-09"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Microsoft.Extensions.Validation",
+          "version": "10.0.15",
+          "advisory": "GHSA-rqwp-67g9-2w53",
+          "cve": "CVE-2026-136568",
+          "severity": "high",
+          "blocking": true,
+          "summary": "Microsoft Security Advisory CVE-2026-136568 - ASP.NET Core Denial of Service Vulnerability",
+          "fixedIn": "10.0.16",
+          "url": "https://osv.dev/vulnerability/GHSA-rqwp-67g9-2w53",
+          "since": "2026-12-10"
         }
       ],
       "updates": [
@@ -666,9 +772,27 @@
         },
         {
           "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.LiveData",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.LiveData.Core.Ktx",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.Process",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
           "package": "Xamarin.Firebase.Messaging",
           "version": "125.1.3",
-          "latest": "126.0.1"
+          "latest": "126.0.2"
         },
         {
           "ecosystem": "NuGet",
@@ -722,6 +846,19 @@
           "fixedIn": "SDK 10.0.405",
           "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
           "since": "2026-12-09"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Microsoft.Extensions.Validation",
+          "version": "10.0.15",
+          "advisory": "GHSA-rqwp-67g9-2w53",
+          "cve": "CVE-2026-136568",
+          "severity": "high",
+          "blocking": true,
+          "summary": "Microsoft Security Advisory CVE-2026-136568 - ASP.NET Core Denial of Service Vulnerability",
+          "fixedIn": "10.0.16",
+          "url": "https://osv.dev/vulnerability/GHSA-rqwp-67g9-2w53",
+          "since": "2026-12-10"
         }
       ],
       "updates": [
@@ -841,9 +978,27 @@
         },
         {
           "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.LiveData",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.LiveData.Core.Ktx",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Xamarin.AndroidX.Lifecycle.Process",
+          "version": "2.11.0.1",
+          "latest": "2.11.1"
+        },
+        {
+          "ecosystem": "NuGet",
           "package": "Xamarin.Firebase.Messaging",
           "version": "125.1.3",
-          "latest": "126.0.1"
+          "latest": "126.0.2"
         },
         {
           "ecosystem": "NuGet",

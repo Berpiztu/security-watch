@@ -48,7 +48,7 @@
       "fixedIn": "SDK 10.0.404",
       "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.15/10.0.15.md",
       "opened": "2026-11-11",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
       "where": [
         "develop"
       ]
@@ -83,7 +83,7 @@
       "fixedIn": "SDK 10.0.405",
       "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
       "opened": "2026-12-09",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
       "where": [
         "main",
         "v1.0.78",
@@ -103,7 +103,7 @@
       "fixedIn": "SDK 10.0.405",
       "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
       "opened": "2026-12-09",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
       "where": [
         "develop"
       ]
@@ -120,7 +120,28 @@
       "fixedIn": "SDK 10.0.405",
       "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
       "opened": "2026-12-09",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
+      "where": [
+        "develop",
+        "main",
+        "v1.10.0.5",
+        "v1.10.0.6",
+        "v1.10.0.7"
+      ]
+    },
+    {
+      "project": "wslc-ai-agent",
+      "key": "NuGet|Microsoft.Extensions.Validation|10.0.15|GHSA-rqwp-67g9-2w53",
+      "ecosystem": "NuGet",
+      "package": "Microsoft.Extensions.Validation",
+      "version": "10.0.15",
+      "advisory": "GHSA-rqwp-67g9-2w53",
+      "cve": "CVE-2026-136568",
+      "severity": "high",
+      "fixedIn": "10.0.16",
+      "url": "https://osv.dev/vulnerability/GHSA-rqwp-67g9-2w53",
+      "opened": "2026-12-10",
+      "lastSeen": "2026-12-10",
       "where": [
         "develop",
         "main",

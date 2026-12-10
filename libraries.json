@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T19:04:56Z",
+  "checked": "2026-12-10T20:59:15Z",
   "libraries": [
     {
       "ecosystem": "dotnet-sdk",
@@ -1010,7 +1010,16 @@
       "name": "Microsoft.Extensions.Validation",
       "version": "10.0.15",
       "latest": "11.0.1",
-      "vulnerabilities": [],
+      "vulnerabilities": [
+        {
+          "advisory": "GHSA-rqwp-67g9-2w53",
+          "cve": "CVE-2026-136568",
+          "severity": "high",
+          "summary": "Microsoft Security Advisory CVE-2026-136568 - ASP.NET Core Denial of Service Vulnerability",
+          "fixedIn": "10.0.16",
+          "url": "https://osv.dev/vulnerability/GHSA-rqwp-67g9-2w53"
+        }
+      ],
       "usedBy": [
         "wslc-ai-agent@develop",
         "wslc-ai-agent@main",
@@ -1845,7 +1854,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.Android.Glide",
       "version": "4.16.0.14",
-      "latest": "5.0.9",
+      "latest": "5.0.10",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -1857,7 +1866,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.Android.Glide.Annotations",
       "version": "4.16.0.14",
-      "latest": "5.0.9",
+      "latest": "5.0.10",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -1869,7 +1878,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.Android.Glide.DiskLruCache",
       "version": "4.16.0.14",
-      "latest": "5.0.9",
+      "latest": "5.0.10",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -1881,7 +1890,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.Android.Glide.GifDecoder",
       "version": "4.16.0.14",
-      "latest": "5.0.9",
+      "latest": "5.0.10",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -2063,7 +2072,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Compose.Runtime.Annotation",
       "version": "1.11.3.1",
-      "latest": "1.12.1",
+      "latest": "1.13.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -2075,7 +2084,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Compose.Runtime.Annotation.Android",
       "version": "1.11.3.1",
-      "latest": "1.12.1",
+      "latest": "1.13.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -2485,7 +2494,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.Common",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -2497,7 +2506,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.Common.Jvm",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -2509,7 +2518,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.LiveData",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -2523,7 +2532,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.LiveData.Core",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -2535,7 +2544,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.LiveData.Core.Ktx",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -2549,7 +2558,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.Process",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -2563,7 +2572,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.Runtime",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -2575,7 +2584,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.Runtime.Android",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -2587,7 +2596,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.Runtime.Ktx",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -2599,7 +2608,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.Runtime.Ktx.Android",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -2611,7 +2620,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.ViewModel",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -2623,7 +2632,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.ViewModel.Android",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -2635,7 +2644,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.ViewModel.Ktx",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -2647,7 +2656,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.ViewModelSavedState",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -2659,7 +2668,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.Lifecycle.ViewModelSavedState.Android",
       "version": "2.11.0.1",
-      "latest": "2.11.0.1",
+      "latest": "2.11.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3055,7 +3064,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.Build.Download",
       "version": "0.11.4",
-      "latest": "0.11.6",
+      "latest": "0.11.7",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3079,7 +3088,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.Firebase.Common",
       "version": "122.2.1",
-      "latest": "123.0.0",
+      "latest": "123.0.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3103,7 +3112,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.Firebase.Datatransport",
       "version": "120.0.1.4",
-      "latest": "121.0.0",
+      "latest": "121.0.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3151,7 +3160,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.Firebase.Iid.Interop",
       "version": "117.1.0.27",
-      "latest": "117.1.0.27",
+      "latest": "117.1.0.28",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3163,7 +3172,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.Firebase.Installations",
       "version": "119.1.2.1",
-      "latest": "120.0.0",
+      "latest": "120.0.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3175,7 +3184,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.Firebase.Installations.InterOp",
       "version": "117.3.0.3",
-      "latest": "118.0.0",
+      "latest": "118.0.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3187,7 +3196,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.Firebase.Measurement.Connector",
       "version": "120.0.1.15",
-      "latest": "124.0.0",
+      "latest": "124.0.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3199,7 +3208,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.Firebase.Messaging",
       "version": "125.1.3",
-      "latest": "126.0.1",
+      "latest": "126.0.2",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -3285,7 +3294,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.Google.ErrorProne.Annotations",
       "version": "2.50.0.1",
-      "latest": "2.52.0",
+      "latest": "2.53.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3309,7 +3318,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.GooglePlayServices.Base",
       "version": "118.10.1",
-      "latest": "118.11.1",
+      "latest": "118.11.1.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3321,7 +3330,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.GooglePlayServices.Basement",
       "version": "118.11.0",
-      "latest": "118.12.0",
+      "latest": "118.12.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3333,7 +3342,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.GooglePlayServices.CloudMessaging",
       "version": "117.4.0.2",
-      "latest": "117.4.0.2",
+      "latest": "117.4.0.3",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3345,7 +3354,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.GooglePlayServices.Stats",
       "version": "117.1.0.11",
-      "latest": "117.1.0.11",
+      "latest": "117.1.0.12",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3357,7 +3366,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.GooglePlayServices.Tasks",
       "version": "118.4.1.3",
-      "latest": "118.4.1.3",
+      "latest": "118.4.1.4",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3501,7 +3510,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.KotlinX.Coroutines.Play.Services",
       "version": "1.11.0.2",
-      "latest": "1.11.0.2",
+      "latest": "1.11.0.3",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3513,7 +3522,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.KotlinX.Serialization.Core",
       "version": "1.11.0.1",
-      "latest": "1.12.0",
+      "latest": "1.13.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3525,7 +3534,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.KotlinX.Serialization.Core.Jvm",
       "version": "1.11.0.1",
-      "latest": "1.12.0",
+      "latest": "1.13.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3537,7 +3546,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.KotlinX.Serialization.Json",
       "version": "1.11.0.1",
-      "latest": "1.12.0",
+      "latest": "1.13.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3549,7 +3558,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.KotlinX.Serialization.Json.Jvm",
       "version": "1.11.0.1",
-      "latest": "1.12.0",
+      "latest": "1.13.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3561,7 +3570,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.KotlinX.Serialization.Protobuf",
       "version": "1.11.0.1",
-      "latest": "1.12.0",
+      "latest": "1.13.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
@@ -3573,7 +3582,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.KotlinX.Serialization.Protobuf.Jvm",
       "version": "1.11.0.1",
-      "latest": "1.12.0",
+      "latest": "1.13.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@v1.10.0.5",
