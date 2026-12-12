@@ -3,7 +3,7 @@
   "ref": "develop",
   "type": "branch",
   "commit": "e839497",
-  "sent": "2026-12-12T03:17:42Z",
+  "sent": "2026-12-12T03:25:58Z",
   "packages": [
     {
       "ecosystem": "NuGet",
@@ -415,6 +415,18 @@
     },
     {
       "ecosystem": "NuGet",
+      "name": "Microsoft.Graphics.Win2D",
+      "version": "1.4.0",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.IO.RecyclableMemoryStream",
+      "version": "3.0.1",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
       "name": "Microsoft.JSInterop",
       "version": "10.0.16",
       "direct": false
@@ -469,6 +481,12 @@
     },
     {
       "ecosystem": "NuGet",
+      "name": "Microsoft.Maui.Graphics.Win2D.WinUI.Desktop",
+      "version": "10.0.130",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
       "name": "Microsoft.Maui.Resizetizer",
       "version": "10.0.130",
       "direct": false
@@ -513,6 +531,84 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.TestPlatform.TestHost",
       "version": "17.14.1",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Web.WebView2",
+      "version": "1.0.4314.35",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Windows.SDK.BuildTools",
+      "version": "10.0.26100.8249",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Windows.SDK.BuildTools.MSIX",
+      "version": "1.7.20250829.1",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.WindowsAppSDK",
+      "version": "1.8.260529003",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.WindowsAppSDK.AI",
+      "version": "1.8.76",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.WindowsAppSDK.Base",
+      "version": "1.8.251216001",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.WindowsAppSDK.DWrite",
+      "version": "1.8.25122902",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.WindowsAppSDK.Foundation",
+      "version": "1.8.260527000",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.WindowsAppSDK.InteractiveExperiences",
+      "version": "1.8.260525001",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.WindowsAppSDK.ML",
+      "version": "1.8.2197",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.WindowsAppSDK.Runtime",
+      "version": "1.8.260529003",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.WindowsAppSDK.Widgets",
+      "version": "1.8.251231004",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.WindowsAppSDK.WinUI",
+      "version": "1.8.260528001",
       "direct": false
     },
     {
@@ -567,6 +663,12 @@
       "ecosystem": "NuGet",
       "name": "System.Diagnostics.EventLog",
       "version": "10.0.16",
+      "direct": false
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "System.Numerics.Tensors",
+      "version": "9.0.0",
       "direct": false
     },
     {
