@@ -2,8 +2,8 @@
   "project": "keyplus",
   "ref": "main",
   "type": "branch",
-  "commit": "5faa79a",
-  "sent": "2026-11-14T05:53:44Z",
+  "commit": "3d99e6a",
+  "sent": "2026-12-14T04:04:19Z",
   "packages": [
     {
       "ecosystem": "NuGet",
@@ -32,7 +32,7 @@
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.NET.ILLink.Tasks",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "direct": false
     },
     {
@@ -96,6 +96,6 @@
       "direct": true
     }
   ],
-  "dotnetSdk": "10.0.404",
+  "dotnetSdk": "10.0.405",
   "images": []
 }

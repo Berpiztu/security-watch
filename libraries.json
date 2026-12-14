@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T03:48:16Z",
+  "checked": "2026-12-14T04:05:11Z",
   "libraries": [
     {
       "ecosystem": "dotnet-sdk",
@@ -17,7 +17,6 @@
         }
       ],
       "usedBy": [
-        "keyplus@main",
         "keyplus@v1.0.78",
         "keyplus@v1.0.79",
         "keyplus@v1.0.80",
@@ -34,6 +33,7 @@
       "vulnerabilities": [],
       "usedBy": [
         "keyplus@develop",
+        "keyplus@main",
         "wslc-ai-agent@develop",
         "wslc-ai-agent@main"
       ]
@@ -1729,7 +1729,6 @@
       "latest": "11.0.1",
       "vulnerabilities": [],
       "usedBy": [
-        "keyplus@main",
         "keyplus@v1.0.78",
         "keyplus@v1.0.79",
         "keyplus@v1.0.80",
@@ -1746,6 +1745,7 @@
       "vulnerabilities": [],
       "usedBy": [
         "keyplus@develop",
+        "keyplus@main",
         "wslc-ai-agent@develop",
         "wslc-ai-agent@main"
       ]
@@ -2061,7 +2061,6 @@
       "ecosystem": "NuGet",
       "name": "ModelContextProtocol.AspNetCore",
       "version": "2.2.0",
-      "latest": "2.4.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
