@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T03:42:09Z",
+  "checked": "2026-12-14T03:48:16Z",
   "libraries": [
     {
       "ecosystem": "dotnet-sdk",
@@ -17,7 +17,6 @@
         }
       ],
       "usedBy": [
-        "keyplus@develop",
         "keyplus@main",
         "keyplus@v1.0.78",
         "keyplus@v1.0.79",
@@ -34,6 +33,7 @@
       "latest": "10.0.405",
       "vulnerabilities": [],
       "usedBy": [
+        "keyplus@develop",
         "wslc-ai-agent@develop",
         "wslc-ai-agent@main"
       ]
