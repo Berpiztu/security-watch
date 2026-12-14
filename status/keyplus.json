@@ -1,6 +1,6 @@
 {
   "project": "keyplus",
-  "checked": "2026-12-14T04:05:11Z",
+  "checked": "2026-12-14T04:07:31Z",
   "refs": [
     {
       "ref": "main",
@@ -36,6 +36,35 @@
       "type": "branch",
       "commit": "571142d",
       "sent": "2026-12-14T03:47:38Z",
+      "blocking": false,
+      "findings": [],
+      "updates": [
+        {
+          "ecosystem": "NuGet",
+          "package": "Microsoft.ML.OnnxRuntime",
+          "version": "1.31.0",
+          "latest": "1.32.0"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Microsoft.ML.Tokenizers",
+          "version": "2.0.1",
+          "latest": "3.0.0"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "NAudio.WinMM",
+          "version": "2.2.1",
+          "latest": "3.3.0"
+        }
+      ],
+      "images": []
+    },
+    {
+      "ref": "v1.0.81",
+      "type": "release",
+      "commit": "b409944",
+      "sent": "2026-12-14T04:06:45Z",
       "blocking": false,
       "findings": [],
       "updates": [
@@ -115,56 +144,6 @@
       "type": "release",
       "commit": "d0c76f9",
       "sent": "2026-12-03T03:10:26Z",
-      "blocking": true,
-      "worst": "security-release",
-      "findings": [
-        {
-          "ecosystem": "dotnet-sdk",
-          "package": ".NET SDK",
-          "version": "10.0.404",
-          "advisory": "dotnet-10.0.16",
-          "cve": "CVE-2026-133284, CVE-2026-133298, CVE-2026-133290, CVE-2026-133291, CVE-2026-136581, CVE-2026-136568, CVE-2026-133295, CVE-2026-136567, CVE-2026-133296, CVE-2026-133301, CVE-2026-133288, CVE-2026-133292, CVE-2026-133299, CVE-2026-133285, CVE-2026-128145, CVE-2026-133297, CVE-2026-133286, CVE-2026-133287, CVE-2026-136570, CVE-2026-133289, CVE-2026-133293, CVE-2026-135352, CVE-2026-139922",
-          "severity": "security-release",
-          "blocking": true,
-          "summary": "The SDK bundles runtime 10.0.15; .NET 10.0.16, a security release, fixed 23 CVEs after it",
-          "fixedIn": "SDK 10.0.405",
-          "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
-          "since": "2026-12-09"
-        }
-      ],
-      "updates": [
-        {
-          "ecosystem": "NuGet",
-          "package": "Microsoft.ML.OnnxRuntime",
-          "version": "1.31.0",
-          "latest": "1.32.0"
-        },
-        {
-          "ecosystem": "NuGet",
-          "package": "Microsoft.ML.Tokenizers",
-          "version": "2.0.1",
-          "latest": "3.0.0"
-        },
-        {
-          "ecosystem": "NuGet",
-          "package": "NAudio.WinMM",
-          "version": "2.2.1",
-          "latest": "3.3.0"
-        },
-        {
-          "ecosystem": "dotnet-sdk",
-          "package": ".NET SDK",
-          "version": "10.0.404",
-          "latest": "10.0.405"
-        }
-      ],
-      "images": []
-    },
-    {
-      "ref": "v1.0.78",
-      "type": "release",
-      "commit": "7efcdd4",
-      "sent": "2026-11-23T18:00:24Z",
       "blocking": true,
       "worst": "security-release",
       "findings": [

@@ -1,6 +1,6 @@
 {
   "project": "wslc-ai-agent",
-  "checked": "2026-12-14T04:05:11Z",
+  "checked": "2026-12-14T04:07:31Z",
   "refs": [
     {
       "ref": "develop",
@@ -85,6 +85,12 @@
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol",
+          "version": "2.2.0",
+          "latest": "2.4.1"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "ModelContextProtocol.AspNetCore",
           "version": "2.2.0",
           "latest": "2.4.1"
         },
@@ -251,6 +257,12 @@
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol",
+          "version": "2.2.0",
+          "latest": "2.4.1"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "ModelContextProtocol.AspNetCore",
           "version": "2.2.0",
           "latest": "2.4.1"
         },
@@ -445,6 +457,12 @@
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol",
+          "version": "2.2.0",
+          "latest": "2.4.1"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "ModelContextProtocol.AspNetCore",
           "version": "2.2.0",
           "latest": "2.4.1"
         },
@@ -650,6 +668,12 @@
         },
         {
           "ecosystem": "NuGet",
+          "package": "ModelContextProtocol.AspNetCore",
+          "version": "2.2.0",
+          "latest": "2.4.1"
+        },
+        {
+          "ecosystem": "NuGet",
           "package": "MudBlazor",
           "version": "9.10.0",
           "latest": "9.15.0"
@@ -845,6 +869,12 @@
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol",
+          "version": "2.2.0",
+          "latest": "2.4.1"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "ModelContextProtocol.AspNetCore",
           "version": "2.2.0",
           "latest": "2.4.1"
         },
