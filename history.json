@@ -49,6 +49,7 @@
       "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.15/10.0.15.md",
       "opened": "2026-11-11",
       "lastSeen": "2026-12-13",
+      "closed": "2026-12-14",
       "where": [
         "develop"
       ]
@@ -83,8 +84,9 @@
       "fixedIn": "SDK 10.0.405",
       "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
       "opened": "2026-12-09",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "where": [
+        "develop",
         "main",
         "v1.0.78",
         "v1.0.79",
@@ -104,6 +106,7 @@
       "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
       "opened": "2026-12-09",
       "lastSeen": "2026-12-13",
+      "closed": "2026-12-14",
       "where": [
         "develop"
       ]
@@ -120,7 +123,7 @@
       "fixedIn": "SDK 10.0.405",
       "url": "https://github.com/dotnet/core/blob/main/release-notes/10.0/10.0.16/10.0.16.md",
       "opened": "2026-12-09",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "where": [
         "v1.10.0.5",
         "v1.10.0.6",
@@ -139,7 +142,7 @@
       "fixedIn": "10.0.16",
       "url": "https://osv.dev/vulnerability/GHSA-rqwp-67g9-2w53",
       "opened": "2026-12-10",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "where": [
         "v1.10.0.5",
         "v1.10.0.6",
