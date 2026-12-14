@@ -1,6 +1,6 @@
 {
   "project": "keyplus",
-  "checked": "2026-12-14T04:07:31Z",
+  "checked": "2026-12-14T22:53:53Z",
   "refs": [
     {
       "ref": "main",
@@ -27,6 +27,12 @@
           "package": "NAudio.WinMM",
           "version": "2.2.1",
           "latest": "3.3.0"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Vortice.Direct2D1",
+          "version": "3.8.3",
+          "latest": "3.9.0"
         }
       ],
       "images": []
@@ -56,6 +62,12 @@
           "package": "NAudio.WinMM",
           "version": "2.2.1",
           "latest": "3.3.0"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Vortice.Direct2D1",
+          "version": "3.8.3",
+          "latest": "3.9.0"
         }
       ],
       "images": []
@@ -85,6 +97,12 @@
           "package": "NAudio.WinMM",
           "version": "2.2.1",
           "latest": "3.3.0"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Vortice.Direct2D1",
+          "version": "3.8.3",
+          "latest": "3.9.0"
         }
       ],
       "images": []
@@ -129,6 +147,12 @@
           "package": "NAudio.WinMM",
           "version": "2.2.1",
           "latest": "3.3.0"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Vortice.Direct2D1",
+          "version": "3.8.3",
+          "latest": "3.9.0"
         },
         {
           "ecosystem": "dotnet-sdk",
@@ -179,6 +203,12 @@
           "package": "NAudio.WinMM",
           "version": "2.2.1",
           "latest": "3.3.0"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "Vortice.Direct2D1",
+          "version": "3.8.3",
+          "latest": "3.9.0"
         },
         {
           "ecosystem": "dotnet-sdk",

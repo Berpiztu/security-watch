@@ -1,6 +1,6 @@
 {
   "project": "wslc-ai-agent",
-  "checked": "2026-12-14T04:07:31Z",
+  "checked": "2026-12-14T22:53:53Z",
   "refs": [
     {
       "ref": "develop",
@@ -164,7 +164,7 @@
           "ecosystem": "PyPI",
           "package": "redis",
           "version": "5.0.8",
-          "latest": "8.2.0"
+          "latest": "8.2.1"
         }
       ],
       "images": [
@@ -336,7 +336,7 @@
           "ecosystem": "PyPI",
           "package": "redis",
           "version": "5.0.8",
-          "latest": "8.2.0"
+          "latest": "8.2.1"
         }
       ],
       "images": [
@@ -536,7 +536,7 @@
           "ecosystem": "PyPI",
           "package": "redis",
           "version": "5.0.8",
-          "latest": "8.2.0"
+          "latest": "8.2.1"
         },
         {
           "ecosystem": "dotnet-sdk",
@@ -742,7 +742,7 @@
           "ecosystem": "PyPI",
           "package": "redis",
           "version": "5.0.8",
-          "latest": "8.2.0"
+          "latest": "8.2.1"
         },
         {
           "ecosystem": "dotnet-sdk",
@@ -948,7 +948,7 @@
           "ecosystem": "PyPI",
           "package": "redis",
           "version": "5.0.8",
-          "latest": "8.2.0"
+          "latest": "8.2.1"
         },
         {
           "ecosystem": "dotnet-sdk",

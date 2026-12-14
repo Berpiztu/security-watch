@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T04:07:31Z",
+  "checked": "2026-12-14T22:53:53Z",
   "libraries": [
     {
       "ecosystem": "dotnet-sdk",
@@ -1856,7 +1856,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Web.WebView2",
       "version": "1.0.3179.45",
-      "latest": "1.0.4370.26",
+      "latest": "1.0.4402.50",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@main",
@@ -1869,7 +1869,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Web.WebView2",
       "version": "1.0.4314.35",
-      "latest": "1.0.4370.26",
+      "latest": "1.0.4402.50",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop"
@@ -2255,7 +2255,7 @@
       "ecosystem": "NuGet",
       "name": "Vortice.Direct2D1",
       "version": "3.8.3",
-      "latest": "3.8.3",
+      "latest": "3.9.0",
       "vulnerabilities": [],
       "usedBy": [
         "keyplus@develop",
@@ -2269,7 +2269,7 @@
       "ecosystem": "NuGet",
       "name": "Vortice.DirectX",
       "version": "3.8.3",
-      "latest": "3.8.3",
+      "latest": "3.9.0",
       "vulnerabilities": [],
       "usedBy": [
         "keyplus@develop",
@@ -2283,7 +2283,7 @@
       "ecosystem": "NuGet",
       "name": "Vortice.DXGI",
       "version": "3.8.3",
-      "latest": "3.8.3",
+      "latest": "3.9.0",
       "vulnerabilities": [],
       "usedBy": [
         "keyplus@develop",
@@ -4381,7 +4381,7 @@
       "ecosystem": "PyPI",
       "name": "redis",
       "version": "5.0.8",
-      "latest": "8.2.0",
+      "latest": "8.2.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
