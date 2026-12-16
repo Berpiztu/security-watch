@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T22:53:53Z",
+  "checked": "2026-12-16T01:20:37Z",
   "libraries": [
     {
       "ecosystem": "dotnet-sdk",
@@ -2089,7 +2089,7 @@
       "ecosystem": "NuGet",
       "name": "MudBlazor",
       "version": "9.10.0",
-      "latest": "9.15.0",
+      "latest": "9.16.0",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
@@ -3929,7 +3929,7 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.Google.Guava.ListenableFuture",
       "version": "1.0.0.32",
-      "latest": "9999.0.0",
+      "latest": "9999.0.0.1",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
