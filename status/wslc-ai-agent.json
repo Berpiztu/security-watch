@@ -1,12 +1,12 @@
 {
   "project": "wslc-ai-agent",
-  "checked": "2026-12-16T16:04:57Z",
+  "checked": "2026-12-17T08:28:08Z",
   "refs": [
     {
-      "ref": "develop",
+      "ref": "main",
       "type": "branch",
-      "commit": "e839497",
-      "sent": "2026-12-12T03:25:58Z",
+      "commit": "9327992",
+      "sent": "2026-12-17T08:27:13Z",
       "blocking": false,
       "findings": [],
       "updates": [
@@ -43,7 +43,7 @@
         {
           "ecosystem": "NuGet",
           "package": "Microsoft.AspNetCore.Components.WebView.Maui",
-          "version": "10.0.130",
+          "version": "10.0.110",
           "latest": "11.0.20"
         },
         {
@@ -67,7 +67,7 @@
         {
           "ecosystem": "NuGet",
           "package": "Microsoft.Maui.Controls",
-          "version": "10.0.130",
+          "version": "10.0.110",
           "latest": "11.0.20"
         },
         {
@@ -175,10 +175,10 @@
       ]
     },
     {
-      "ref": "main",
+      "ref": "develop",
       "type": "branch",
-      "commit": "4d840e3",
-      "sent": "2026-12-12T01:16:51Z",
+      "commit": "e839497",
+      "sent": "2026-12-12T03:25:58Z",
       "blocking": false,
       "findings": [],
       "updates": [
@@ -215,7 +215,7 @@
         {
           "ecosystem": "NuGet",
           "package": "Microsoft.AspNetCore.Components.WebView.Maui",
-          "version": "10.0.110",
+          "version": "10.0.130",
           "latest": "11.0.20"
         },
         {
@@ -239,7 +239,7 @@
         {
           "ecosystem": "NuGet",
           "package": "Microsoft.Maui.Controls",
-          "version": "10.0.110",
+          "version": "10.0.130",
           "latest": "11.0.20"
         },
         {
