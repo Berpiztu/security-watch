@@ -1,6 +1,6 @@
 {
   "project": "wslc-ai-agent",
-  "checked": "2026-12-17T11:46:26Z",
+  "checked": "2026-12-19T10:51:43Z",
   "refs": [
     {
       "ref": "main",
@@ -80,19 +80,19 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Playwright",
           "version": "1.62.0",
-          "latest": "1.66.0"
+          "latest": "1.66.1"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol",
           "version": "2.2.0",
-          "latest": "2.4.1"
+          "latest": "2.5.0"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol.AspNetCore",
           "version": "2.2.0",
-          "latest": "2.4.1"
+          "latest": "2.5.0"
         },
         {
           "ecosystem": "NuGet",
@@ -252,19 +252,19 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Playwright",
           "version": "1.62.0",
-          "latest": "1.66.0"
+          "latest": "1.66.1"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol",
           "version": "2.2.0",
-          "latest": "2.4.1"
+          "latest": "2.5.0"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol.AspNetCore",
           "version": "2.2.0",
-          "latest": "2.4.1"
+          "latest": "2.5.0"
         },
         {
           "ecosystem": "NuGet",
@@ -452,19 +452,19 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Playwright",
           "version": "1.62.0",
-          "latest": "1.66.0"
+          "latest": "1.66.1"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol",
           "version": "2.2.0",
-          "latest": "2.4.1"
+          "latest": "2.5.0"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol.AspNetCore",
           "version": "2.2.0",
-          "latest": "2.4.1"
+          "latest": "2.5.0"
         },
         {
           "ecosystem": "NuGet",
@@ -658,19 +658,19 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Playwright",
           "version": "1.62.0",
-          "latest": "1.66.0"
+          "latest": "1.66.1"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol",
           "version": "2.2.0",
-          "latest": "2.4.1"
+          "latest": "2.5.0"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol.AspNetCore",
           "version": "2.2.0",
-          "latest": "2.4.1"
+          "latest": "2.5.0"
         },
         {
           "ecosystem": "NuGet",
@@ -864,19 +864,19 @@
           "ecosystem": "NuGet",
           "package": "Microsoft.Playwright",
           "version": "1.62.0",
-          "latest": "1.66.0"
+          "latest": "1.66.1"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol",
           "version": "2.2.0",
-          "latest": "2.4.1"
+          "latest": "2.5.0"
         },
         {
           "ecosystem": "NuGet",
           "package": "ModelContextProtocol.AspNetCore",
           "version": "2.2.0",
-          "latest": "2.4.1"
+          "latest": "2.5.0"
         },
         {
           "ecosystem": "NuGet",

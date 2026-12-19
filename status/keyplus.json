@@ -1,6 +1,6 @@
 {
   "project": "keyplus",
-  "checked": "2026-12-17T11:46:26Z",
+  "checked": "2026-12-19T10:51:43Z",
   "refs": [
     {
       "ref": "main",
@@ -26,7 +26,7 @@
           "ecosystem": "NuGet",
           "package": "NAudio.WinMM",
           "version": "2.2.1",
-          "latest": "3.3.0"
+          "latest": "3.4.0"
         },
         {
           "ecosystem": "NuGet",
@@ -61,7 +61,7 @@
           "ecosystem": "NuGet",
           "package": "NAudio.WinMM",
           "version": "2.2.1",
-          "latest": "3.3.0"
+          "latest": "3.4.0"
         },
         {
           "ecosystem": "NuGet",
@@ -96,7 +96,7 @@
           "ecosystem": "NuGet",
           "package": "NAudio.WinMM",
           "version": "2.2.1",
-          "latest": "3.3.0"
+          "latest": "3.4.0"
         },
         {
           "ecosystem": "NuGet",
@@ -146,7 +146,7 @@
           "ecosystem": "NuGet",
           "package": "NAudio.WinMM",
           "version": "2.2.1",
-          "latest": "3.3.0"
+          "latest": "3.4.0"
         },
         {
           "ecosystem": "NuGet",
@@ -202,7 +202,7 @@
           "ecosystem": "NuGet",
           "package": "NAudio.WinMM",
           "version": "2.2.1",
-          "latest": "3.3.0"
+          "latest": "3.4.0"
         },
         {
           "ecosystem": "NuGet",
