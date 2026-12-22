@@ -1,14 +1,29 @@
 {
   "project": "wslc-ai-agent",
-  "checked": "2026-12-21T13:10:55Z",
+  "checked": "2026-12-22T12:47:39Z",
   "refs": [
     {
       "ref": "main",
       "type": "branch",
       "commit": "9327992",
       "sent": "2026-12-17T08:27:13Z",
-      "blocking": false,
-      "findings": [],
+      "blocking": true,
+      "worst": "high",
+      "findings": [
+        {
+          "ecosystem": "NuGet",
+          "package": "YamlDotNet",
+          "version": "16.2.1",
+          "advisory": "GHSA-r5w3-c3gf-w53h",
+          "cve": "CVE-2026-142212",
+          "severity": "high",
+          "blocking": true,
+          "summary": "YamlDotNet: recursive node hashing can cause stack exhaustion",
+          "fixedIn": "18.1.2",
+          "url": "https://osv.dev/vulnerability/GHSA-r5w3-c3gf-w53h",
+          "since": "2026-12-22"
+        }
+      ],
       "updates": [
         {
           "ecosystem": "NuGet",
@@ -179,8 +194,23 @@
       "type": "branch",
       "commit": "e839497",
       "sent": "2026-12-12T03:25:58Z",
-      "blocking": false,
-      "findings": [],
+      "blocking": true,
+      "worst": "high",
+      "findings": [
+        {
+          "ecosystem": "NuGet",
+          "package": "YamlDotNet",
+          "version": "16.2.1",
+          "advisory": "GHSA-r5w3-c3gf-w53h",
+          "cve": "CVE-2026-142212",
+          "severity": "high",
+          "blocking": true,
+          "summary": "YamlDotNet: recursive node hashing can cause stack exhaustion",
+          "fixedIn": "18.1.2",
+          "url": "https://osv.dev/vulnerability/GHSA-r5w3-c3gf-w53h",
+          "since": "2026-12-22"
+        }
+      ],
       "updates": [
         {
           "ecosystem": "NuGet",
@@ -379,6 +409,19 @@
           "fixedIn": "10.0.16",
           "url": "https://osv.dev/vulnerability/GHSA-rqwp-67g9-2w53",
           "since": "2026-12-10"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "YamlDotNet",
+          "version": "16.2.1",
+          "advisory": "GHSA-r5w3-c3gf-w53h",
+          "cve": "CVE-2026-142212",
+          "severity": "high",
+          "blocking": true,
+          "summary": "YamlDotNet: recursive node hashing can cause stack exhaustion",
+          "fixedIn": "18.1.2",
+          "url": "https://osv.dev/vulnerability/GHSA-r5w3-c3gf-w53h",
+          "since": "2026-12-22"
         }
       ],
       "updates": [
@@ -585,6 +628,19 @@
           "fixedIn": "10.0.16",
           "url": "https://osv.dev/vulnerability/GHSA-rqwp-67g9-2w53",
           "since": "2026-12-10"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "YamlDotNet",
+          "version": "16.2.1",
+          "advisory": "GHSA-r5w3-c3gf-w53h",
+          "cve": "CVE-2026-142212",
+          "severity": "high",
+          "blocking": true,
+          "summary": "YamlDotNet: recursive node hashing can cause stack exhaustion",
+          "fixedIn": "18.1.2",
+          "url": "https://osv.dev/vulnerability/GHSA-r5w3-c3gf-w53h",
+          "since": "2026-12-22"
         }
       ],
       "updates": [
@@ -791,6 +847,19 @@
           "fixedIn": "10.0.16",
           "url": "https://osv.dev/vulnerability/GHSA-rqwp-67g9-2w53",
           "since": "2026-12-10"
+        },
+        {
+          "ecosystem": "NuGet",
+          "package": "YamlDotNet",
+          "version": "16.2.1",
+          "advisory": "GHSA-r5w3-c3gf-w53h",
+          "cve": "CVE-2026-142212",
+          "severity": "high",
+          "blocking": true,
+          "summary": "YamlDotNet: recursive node hashing can cause stack exhaustion",
+          "fixedIn": "18.1.2",
+          "url": "https://osv.dev/vulnerability/GHSA-r5w3-c3gf-w53h",
+          "since": "2026-12-22"
         }
       ],
       "updates": [
