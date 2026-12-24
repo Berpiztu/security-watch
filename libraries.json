@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23T12:26:50Z",
+  "checked": "2026-12-24T12:36:20Z",
   "libraries": [
     {
       "ecosystem": "dotnet-sdk",
@@ -1857,7 +1857,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Web.WebView2",
       "version": "1.0.3179.45",
-      "latest": "1.0.4402.50",
+      "latest": "1.0.4443.33",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@main",
@@ -1870,7 +1870,7 @@
       "ecosystem": "NuGet",
       "name": "Microsoft.Web.WebView2",
       "version": "1.0.4314.35",
-      "latest": "1.0.4402.50",
+      "latest": "1.0.4443.33",
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop"
