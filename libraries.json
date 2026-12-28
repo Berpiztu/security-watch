@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T06:35:30Z",
+  "checked": "2026-12-28T06:39:23Z",
   "libraries": [
     {
       "ecosystem": "dotnet-sdk",
@@ -322,7 +322,8 @@
       "latest": "11.0.20",
       "vulnerabilities": [],
       "usedBy": [
-        "wslc-ai-agent@develop"
+        "wslc-ai-agent@develop",
+        "wslc-ai-agent@main"
       ]
     },
     {
@@ -1496,7 +1497,8 @@
       "latest": "11.0.20",
       "vulnerabilities": [],
       "usedBy": [
-        "wslc-ai-agent@develop"
+        "wslc-ai-agent@develop",
+        "wslc-ai-agent@main"
       ]
     },
     {
@@ -1507,10 +1509,19 @@
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
-        "wslc-ai-agent@main",
         "wslc-ai-agent@v1.10.0.5",
         "wslc-ai-agent@v1.10.0.6",
         "wslc-ai-agent@v1.10.0.7"
+      ]
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Maui.Controls.Build.Tasks",
+      "version": "10.0.130",
+      "latest": "11.0.20",
+      "vulnerabilities": [],
+      "usedBy": [
+        "wslc-ai-agent@main"
       ]
     },
     {
@@ -1521,10 +1532,19 @@
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
-        "wslc-ai-agent@main",
         "wslc-ai-agent@v1.10.0.5",
         "wslc-ai-agent@v1.10.0.6",
         "wslc-ai-agent@v1.10.0.7"
+      ]
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Maui.Controls.Core",
+      "version": "10.0.130",
+      "latest": "11.0.20",
+      "vulnerabilities": [],
+      "usedBy": [
+        "wslc-ai-agent@main"
       ]
     },
     {
@@ -1535,10 +1555,19 @@
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
-        "wslc-ai-agent@main",
         "wslc-ai-agent@v1.10.0.5",
         "wslc-ai-agent@v1.10.0.6",
         "wslc-ai-agent@v1.10.0.7"
+      ]
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Maui.Controls.Xaml",
+      "version": "10.0.130",
+      "latest": "11.0.20",
+      "vulnerabilities": [],
+      "usedBy": [
+        "wslc-ai-agent@main"
       ]
     },
     {
@@ -1549,10 +1578,19 @@
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
-        "wslc-ai-agent@main",
         "wslc-ai-agent@v1.10.0.5",
         "wslc-ai-agent@v1.10.0.6",
         "wslc-ai-agent@v1.10.0.7"
+      ]
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Maui.Core",
+      "version": "10.0.130",
+      "latest": "11.0.20",
+      "vulnerabilities": [],
+      "usedBy": [
+        "wslc-ai-agent@main"
       ]
     },
     {
@@ -1563,10 +1601,19 @@
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
-        "wslc-ai-agent@main",
         "wslc-ai-agent@v1.10.0.5",
         "wslc-ai-agent@v1.10.0.6",
         "wslc-ai-agent@v1.10.0.7"
+      ]
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Maui.Essentials",
+      "version": "10.0.130",
+      "latest": "11.0.20",
+      "vulnerabilities": [],
+      "usedBy": [
+        "wslc-ai-agent@main"
       ]
     },
     {
@@ -1577,10 +1624,19 @@
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
-        "wslc-ai-agent@main",
         "wslc-ai-agent@v1.10.0.5",
         "wslc-ai-agent@v1.10.0.6",
         "wslc-ai-agent@v1.10.0.7"
+      ]
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Maui.Graphics",
+      "version": "10.0.130",
+      "latest": "11.0.20",
+      "vulnerabilities": [],
+      "usedBy": [
+        "wslc-ai-agent@main"
       ]
     },
     {
@@ -1591,10 +1647,19 @@
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
-        "wslc-ai-agent@main",
         "wslc-ai-agent@v1.10.0.5",
         "wslc-ai-agent@v1.10.0.6",
         "wslc-ai-agent@v1.10.0.7"
+      ]
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Maui.Graphics.Win2D.WinUI.Desktop",
+      "version": "10.0.130",
+      "latest": "11.0.20",
+      "vulnerabilities": [],
+      "usedBy": [
+        "wslc-ai-agent@main"
       ]
     },
     {
@@ -1605,10 +1670,19 @@
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
-        "wslc-ai-agent@main",
         "wslc-ai-agent@v1.10.0.5",
         "wslc-ai-agent@v1.10.0.6",
         "wslc-ai-agent@v1.10.0.7"
+      ]
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Maui.Resizetizer",
+      "version": "10.0.130",
+      "latest": "11.0.20",
+      "vulnerabilities": [],
+      "usedBy": [
+        "wslc-ai-agent@main"
       ]
     },
     {
@@ -1791,10 +1865,19 @@
       "vulnerabilities": [],
       "usedBy": [
         "wslc-ai-agent@develop",
-        "wslc-ai-agent@main",
         "wslc-ai-agent@v1.10.0.5",
         "wslc-ai-agent@v1.10.0.6",
         "wslc-ai-agent@v1.10.0.7"
+      ]
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Microsoft.Web.WebView2",
+      "version": "1.0.4314.35",
+      "latest": "1.0.4443.33",
+      "vulnerabilities": [],
+      "usedBy": [
+        "wslc-ai-agent@main"
       ]
     },
     {
@@ -3629,6 +3712,16 @@
         "wslc-ai-agent@v1.10.0.5",
         "wslc-ai-agent@v1.10.0.6",
         "wslc-ai-agent@v1.10.0.7"
+      ]
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "Xamarin.AndroidX.WebKit",
+      "version": "1.14.0.1",
+      "latest": "1.18.0",
+      "vulnerabilities": [],
+      "usedBy": [
+        "wslc-ai-agent@main"
       ]
     },
     {
