@@ -1,12 +1,12 @@
 {
   "project": "wslc-ai-agent",
-  "checked": "2026-12-28T07:09:41Z",
+  "checked": "2026-12-28T08:22:26Z",
   "refs": [
     {
       "ref": "main",
       "type": "branch",
-      "commit": "b65ccb4",
-      "sent": "2026-12-28T07:09:06Z",
+      "commit": "49ab55a",
+      "sent": "2026-12-28T08:21:44Z",
       "blocking": false,
       "findings": [],
       "updates": [
@@ -162,6 +162,8 @@
         }
       ],
       "images": [
+        "db",
+        "nginx:1",
         "nginx:stable",
         "nvidia/cuda:12.8.1-devel-ubuntu24.04",
         "python:3.12-slim",
