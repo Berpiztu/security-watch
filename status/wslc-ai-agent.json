@@ -1,29 +1,14 @@
 {
   "project": "wslc-ai-agent",
-  "checked": "2026-12-27T11:53:19Z",
+  "checked": "2026-12-28T05:06:22Z",
   "refs": [
     {
       "ref": "main",
       "type": "branch",
-      "commit": "9327992",
-      "sent": "2026-12-17T08:27:13Z",
-      "blocking": true,
-      "worst": "high",
-      "findings": [
-        {
-          "ecosystem": "NuGet",
-          "package": "YamlDotNet",
-          "version": "16.2.1",
-          "advisory": "GHSA-r5w3-c3gf-w53h",
-          "cve": "CVE-2026-142212",
-          "severity": "high",
-          "blocking": true,
-          "summary": "YamlDotNet: recursive node hashing can cause stack exhaustion",
-          "fixedIn": "18.1.2",
-          "url": "https://osv.dev/vulnerability/GHSA-r5w3-c3gf-w53h",
-          "since": "2026-12-22"
-        }
-      ],
+      "commit": "eefa6af",
+      "sent": "2026-12-28T05:05:43Z",
+      "blocking": false,
+      "findings": [],
       "updates": [
         {
           "ecosystem": "NuGet",
@@ -168,12 +153,6 @@
           "package": "xunit.runner.visualstudio",
           "version": "3.1.4",
           "latest": "4.0.2"
-        },
-        {
-          "ecosystem": "NuGet",
-          "package": "YamlDotNet",
-          "version": "16.2.1",
-          "latest": "18.1.2"
         },
         {
           "ecosystem": "PyPI",

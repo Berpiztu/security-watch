@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T11:53:19Z",
+  "checked": "2026-12-28T05:06:22Z",
   "libraries": [
     {
       "ecosystem": "dotnet-sdk",
@@ -4507,10 +4507,19 @@
       ],
       "usedBy": [
         "wslc-ai-agent@develop",
-        "wslc-ai-agent@main",
         "wslc-ai-agent@v1.10.0.5",
         "wslc-ai-agent@v1.10.0.6",
         "wslc-ai-agent@v1.10.0.7"
+      ]
+    },
+    {
+      "ecosystem": "NuGet",
+      "name": "YamlDotNet",
+      "version": "18.1.2",
+      "latest": "18.1.2",
+      "vulnerabilities": [],
+      "usedBy": [
+        "wslc-ai-agent@main"
       ]
     },
     {
