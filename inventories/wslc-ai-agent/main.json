@@ -2,8 +2,8 @@
   "project": "wslc-ai-agent",
   "ref": "main",
   "type": "branch",
-  "commit": "9566d63",
-  "sent": "2026-12-28T06:38:40Z",
+  "commit": "b65ccb4",
+  "sent": "2026-12-28T07:09:06Z",
   "packages": [
     {
       "ecosystem": "NuGet",
@@ -82,12 +82,6 @@
       "name": "Microsoft.AspNetCore.Components.WebView.Maui",
       "version": "10.0.110",
       "direct": true
-    },
-    {
-      "ecosystem": "NuGet",
-      "name": "Microsoft.AspNetCore.Components.WebView.Maui",
-      "version": "10.0.130",
-      "direct": false
     },
     {
       "ecosystem": "NuGet",
@@ -451,56 +445,50 @@
     },
     {
       "ecosystem": "NuGet",
-      "name": "Microsoft.Maui.Controls",
-      "version": "10.0.130",
-      "direct": false
-    },
-    {
-      "ecosystem": "NuGet",
       "name": "Microsoft.Maui.Controls.Build.Tasks",
-      "version": "10.0.130",
+      "version": "10.0.110",
       "direct": false
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Maui.Controls.Core",
-      "version": "10.0.130",
+      "version": "10.0.110",
       "direct": false
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Maui.Controls.Xaml",
-      "version": "10.0.130",
+      "version": "10.0.110",
       "direct": false
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Maui.Core",
-      "version": "10.0.130",
+      "version": "10.0.110",
       "direct": false
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Maui.Essentials",
-      "version": "10.0.130",
+      "version": "10.0.110",
       "direct": false
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Maui.Graphics",
-      "version": "10.0.130",
+      "version": "10.0.110",
       "direct": false
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Maui.Graphics.Win2D.WinUI.Desktop",
-      "version": "10.0.130",
+      "version": "10.0.110",
       "direct": false
     },
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Maui.Resizetizer",
-      "version": "10.0.130",
+      "version": "10.0.110",
       "direct": false
     },
     {
@@ -548,7 +536,7 @@
     {
       "ecosystem": "NuGet",
       "name": "Microsoft.Web.WebView2",
-      "version": "1.0.4314.35",
+      "version": "1.0.3179.45",
       "direct": false
     },
     {
@@ -1275,12 +1263,6 @@
       "ecosystem": "NuGet",
       "name": "Xamarin.AndroidX.ViewPager2",
       "version": "1.1.0.8",
-      "direct": false
-    },
-    {
-      "ecosystem": "NuGet",
-      "name": "Xamarin.AndroidX.WebKit",
-      "version": "1.14.0.1",
       "direct": false
     },
     {
