@@ -2,8 +2,8 @@
   "project": "wslc-ai-agent",
   "ref": "develop",
   "type": "branch",
-  "commit": "b850aec",
-  "sent": "2026-12-28T06:42:41Z",
+  "commit": "74bb8bb",
+  "sent": "2026-12-28T08:23:34Z",
   "packages": [
     {
       "ecosystem": "NuGet",
@@ -1622,6 +1622,8 @@
   ],
   "dotnetSdk": "10.0.405",
   "images": [
+    "db",
+    "nginx:1",
     "nginx:stable",
     "nvidia/cuda:12.8.1-devel-ubuntu24.04",
     "python:3.12-slim",
